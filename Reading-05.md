@@ -9,7 +9,11 @@ Sign up for Heroku and make sure Node.js, npm, and git are installed. Install He
 To create and deploy a simple application via the terminal, use the following commands from within your repo directory:
 
 `heroku create` - creates the application
+
 `git push heroku master` - pushes your code to the application codebase
+
 `heroku ps:scale web=1` - start up an instance of the app
+
 `heroku apps:rename my-app` - name your application (name is variable)
+
 `heroku open` - opens your app in your browser
